@@ -25,4 +25,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2574-left-and-right-sum-differences](https://github.com/sai-jetendra-25/Leetcode/tree/master/2574-left-and-right-sum-differences) |
+## Math
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/sai-jetendra-25/Leetcode/tree/master/0070-climbing-stairs) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/sai-jetendra-25/Leetcode/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/sai-jetendra-25/Leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
