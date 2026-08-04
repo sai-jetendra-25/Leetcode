@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/sai-jetendra-25/Leetcode/tree/master/0001-two-sum) |
 | [0053-maximum-subarray](https://github.com/sai-jetendra-25/Leetcode/tree/master/0053-maximum-subarray) |
+| [0066-plus-one](https://github.com/sai-jetendra-25/Leetcode/tree/master/0066-plus-one) |
 | [0152-maximum-product-subarray](https://github.com/sai-jetendra-25/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0189-rotate-array](https://github.com/sai-jetendra-25/Leetcode/tree/master/0189-rotate-array) |
 | [0303-range-sum-query-immutable](https://github.com/sai-jetendra-25/Leetcode/tree/master/0303-range-sum-query-immutable) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/sai-jetendra-25/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/sai-jetendra-25/Leetcode/tree/master/0009-palindrome-number) |
+| [0066-plus-one](https://github.com/sai-jetendra-25/Leetcode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/sai-jetendra-25/Leetcode/tree/master/0070-climbing-stairs) |
 | [0171-excel-sheet-column-number](https://github.com/sai-jetendra-25/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/sai-jetendra-25/Leetcode/tree/master/0189-rotate-array) |
