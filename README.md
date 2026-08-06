@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/sai-jetendra-25/Leetcode/tree/master/0258-add-digits) |
 | [0507-perfect-number](https://github.com/sai-jetendra-25/Leetcode/tree/master/0507-perfect-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sai-jetendra-25/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0728-self-dividing-numbers](https://github.com/sai-jetendra-25/Leetcode/tree/master/0728-self-dividing-numbers) |
 | [1512-number-of-good-pairs](https://github.com/sai-jetendra-25/Leetcode/tree/master/1512-number-of-good-pairs) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sai-jetendra-25/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/sai-jetendra-25/Leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
