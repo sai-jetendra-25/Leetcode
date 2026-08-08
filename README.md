@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0171-excel-sheet-column-number](https://github.com/sai-jetendra-25/Leetcode/tree/master/0171-excel-sheet-column-number) |
+| [1678-goal-parser-interpretation](https://github.com/sai-jetendra-25/Leetcode/tree/master/1678-goal-parser-interpretation) |
 | [2418-sort-the-people](https://github.com/sai-jetendra-25/Leetcode/tree/master/2418-sort-the-people) |
 | [2678-number-of-senior-citizens](https://github.com/sai-jetendra-25/Leetcode/tree/master/2678-number-of-senior-citizens) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/sai-jetendra-25/Leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
