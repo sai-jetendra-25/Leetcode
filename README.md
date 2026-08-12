@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sai-jetendra-25/Leetcode/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/sai-jetendra-25/Leetcode/tree/master/0013-roman-to-integer) |
 | [0141-linked-list-cycle](https://github.com/sai-jetendra-25/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/sai-jetendra-25/Leetcode/tree/master/0202-happy-number) |
 | [1207-unique-number-of-occurrences](https://github.com/sai-jetendra-25/Leetcode/tree/master/1207-unique-number-of-occurrences) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/sai-jetendra-25/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/sai-jetendra-25/Leetcode/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/sai-jetendra-25/Leetcode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/sai-jetendra-25/Leetcode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/sai-jetendra-25/Leetcode/tree/master/0070-climbing-stairs) |
 | [0171-excel-sheet-column-number](https://github.com/sai-jetendra-25/Leetcode/tree/master/0171-excel-sheet-column-number) |
@@ -128,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/sai-jetendra-25/Leetcode/tree/master/0013-roman-to-integer) |
 | [0171-excel-sheet-column-number](https://github.com/sai-jetendra-25/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [1108-defanging-an-ip-address](https://github.com/sai-jetendra-25/Leetcode/tree/master/1108-defanging-an-ip-address) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/sai-jetendra-25/Leetcode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
