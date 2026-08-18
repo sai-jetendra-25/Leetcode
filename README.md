@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/sai-jetendra-25/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0189-rotate-array](https://github.com/sai-jetendra-25/Leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/sai-jetendra-25/Leetcode/tree/master/0202-happy-number) |
+| [0345-reverse-vowels-of-a-string](https://github.com/sai-jetendra-25/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0455-assign-cookies](https://github.com/sai-jetendra-25/Leetcode/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/sai-jetendra-25/Leetcode/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/sai-jetendra-25/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/sai-jetendra-25/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/sai-jetendra-25/Leetcode/tree/master/0013-roman-to-integer) |
 | [0171-excel-sheet-column-number](https://github.com/sai-jetendra-25/Leetcode/tree/master/0171-excel-sheet-column-number) |
+| [0345-reverse-vowels-of-a-string](https://github.com/sai-jetendra-25/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [1108-defanging-an-ip-address](https://github.com/sai-jetendra-25/Leetcode/tree/master/1108-defanging-an-ip-address) |
 | [1408-string-matching-in-an-array](https://github.com/sai-jetendra-25/Leetcode/tree/master/1408-string-matching-in-an-array) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/sai-jetendra-25/Leetcode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
