@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/sai-jetendra-25/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/sai-jetendra-25/Leetcode/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/sai-jetendra-25/Leetcode/tree/master/0234-palindrome-linked-list) |
+| [2296-design-a-text-editor](https://github.com/sai-jetendra-25/Leetcode/tree/master/2296-design-a-text-editor) |
 ## Two Pointers
 |  |
 | ------- |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1389-create-target-array-in-the-given-order](https://github.com/sai-jetendra-25/Leetcode/tree/master/1389-create-target-array-in-the-given-order) |
 | [1929-concatenation-of-array](https://github.com/sai-jetendra-25/Leetcode/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/sai-jetendra-25/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2296-design-a-text-editor](https://github.com/sai-jetendra-25/Leetcode/tree/master/2296-design-a-text-editor) |
 ## Binary Search
 |  |
 | ------- |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1773-count-items-matching-a-rule](https://github.com/sai-jetendra-25/Leetcode/tree/master/1773-count-items-matching-a-rule) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/sai-jetendra-25/Leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/sai-jetendra-25/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2296-design-a-text-editor](https://github.com/sai-jetendra-25/Leetcode/tree/master/2296-design-a-text-editor) |
 | [2418-sort-the-people](https://github.com/sai-jetendra-25/Leetcode/tree/master/2418-sort-the-people) |
 | [2678-number-of-senior-citizens](https://github.com/sai-jetendra-25/Leetcode/tree/master/2678-number-of-senior-citizens) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/sai-jetendra-25/Leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -225,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0155-min-stack](https://github.com/sai-jetendra-25/Leetcode/tree/master/0155-min-stack) |
 | [0303-range-sum-query-immutable](https://github.com/sai-jetendra-25/Leetcode/tree/master/0303-range-sum-query-immutable) |
+| [2296-design-a-text-editor](https://github.com/sai-jetendra-25/Leetcode/tree/master/2296-design-a-text-editor) |
 ## Interactive
 |  |
 | ------- |
@@ -263,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/sai-jetendra-25/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/sai-jetendra-25/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/sai-jetendra-25/Leetcode/tree/master/0682-baseball-game) |
+| [2296-design-a-text-editor](https://github.com/sai-jetendra-25/Leetcode/tree/master/2296-design-a-text-editor) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -271,4 +276,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/sai-jetendra-25/Leetcode/tree/master/0496-next-greater-element-i) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [2296-design-a-text-editor](https://github.com/sai-jetendra-25/Leetcode/tree/master/2296-design-a-text-editor) |
 <!---LeetCode Topics End-->
