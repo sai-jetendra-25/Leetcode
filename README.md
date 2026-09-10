@@ -178,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sai-jetendra-25/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/sai-jetendra-25/Leetcode/tree/master/0013-roman-to-integer) |
+| [0020-valid-parentheses](https://github.com/sai-jetendra-25/Leetcode/tree/master/0020-valid-parentheses) |
 | [0171-excel-sheet-column-number](https://github.com/sai-jetendra-25/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0345-reverse-vowels-of-a-string](https://github.com/sai-jetendra-25/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [1108-defanging-an-ip-address](https://github.com/sai-jetendra-25/Leetcode/tree/master/1108-defanging-an-ip-address) |
@@ -263,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/sai-jetendra-25/Leetcode/tree/master/0020-valid-parentheses) |
 | [0155-min-stack](https://github.com/sai-jetendra-25/Leetcode/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/sai-jetendra-25/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/sai-jetendra-25/Leetcode/tree/master/0496-next-greater-element-i) |
@@ -280,4 +282,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2296-design-a-text-editor](https://github.com/sai-jetendra-25/Leetcode/tree/master/2296-design-a-text-editor) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/sai-jetendra-25/Leetcode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
