@@ -181,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/sai-jetendra-25/Leetcode/tree/master/0020-valid-parentheses) |
 | [0171-excel-sheet-column-number](https://github.com/sai-jetendra-25/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0345-reverse-vowels-of-a-string](https://github.com/sai-jetendra-25/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/sai-jetendra-25/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1108-defanging-an-ip-address](https://github.com/sai-jetendra-25/Leetcode/tree/master/1108-defanging-an-ip-address) |
 | [1408-string-matching-in-an-array](https://github.com/sai-jetendra-25/Leetcode/tree/master/1408-string-matching-in-an-array) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/sai-jetendra-25/Leetcode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
@@ -269,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/sai-jetendra-25/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/sai-jetendra-25/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/sai-jetendra-25/Leetcode/tree/master/0682-baseball-game) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/sai-jetendra-25/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2296-design-a-text-editor](https://github.com/sai-jetendra-25/Leetcode/tree/master/2296-design-a-text-editor) |
 ## Floyd's Cycle Finding Algorithm
 |  |
