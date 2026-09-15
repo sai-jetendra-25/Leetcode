@@ -230,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0155-min-stack](https://github.com/sai-jetendra-25/Leetcode/tree/master/0155-min-stack) |
 | [0303-range-sum-query-immutable](https://github.com/sai-jetendra-25/Leetcode/tree/master/0303-range-sum-query-immutable) |
+| [0933-number-of-recent-calls](https://github.com/sai-jetendra-25/Leetcode/tree/master/0933-number-of-recent-calls) |
 | [2296-design-a-text-editor](https://github.com/sai-jetendra-25/Leetcode/tree/master/2296-design-a-text-editor) |
 ## Interactive
 |  |
@@ -288,4 +289,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/sai-jetendra-25/Leetcode/tree/master/0020-valid-parentheses) |
+## Queue
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/sai-jetendra-25/Leetcode/tree/master/0933-number-of-recent-calls) |
+## Data Stream
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/sai-jetendra-25/Leetcode/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
