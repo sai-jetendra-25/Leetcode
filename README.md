@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/sai-jetendra-25/Leetcode/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/sai-jetendra-25/Leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/sai-jetendra-25/Leetcode/tree/master/0189-rotate-array) |
+| [0217-contains-duplicate](https://github.com/sai-jetendra-25/Leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/sai-jetendra-25/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/sai-jetendra-25/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/sai-jetendra-25/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/sai-jetendra-25/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/sai-jetendra-25/Leetcode/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/sai-jetendra-25/Leetcode/tree/master/0202-happy-number) |
+| [0217-contains-duplicate](https://github.com/sai-jetendra-25/Leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/sai-jetendra-25/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0347-top-k-frequent-elements](https://github.com/sai-jetendra-25/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/sai-jetendra-25/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
@@ -266,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/sai-jetendra-25/Leetcode/tree/master/0015-3sum) |
 | [0148-sort-list](https://github.com/sai-jetendra-25/Leetcode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/sai-jetendra-25/Leetcode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/sai-jetendra-25/Leetcode/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/sai-jetendra-25/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0414-third-maximum-number](https://github.com/sai-jetendra-25/Leetcode/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/sai-jetendra-25/Leetcode/tree/master/0455-assign-cookies) |
