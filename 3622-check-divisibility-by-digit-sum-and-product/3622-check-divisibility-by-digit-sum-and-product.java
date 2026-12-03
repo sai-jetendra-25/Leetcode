@@ -1,15 +1,16 @@
 class Solution {
     public boolean checkDivisibility(int n) {
-        int orig = n;
+        int org = n;
         int sum = 0;
-        int prod = 1;
-        while (n > 0) {
-            int d = n % 10;
-            sum += d;
-            prod *= d;
+        int pro = 1;
+        while (n != 0) {
+            int rem = n % 10;
+            sum += rem;
+            pro *= rem;
             n /= 10;
+
         }
-        return orig % (sum + prod)==0;
+        return org % (sum + pro) == 0;
 
     }
 }
