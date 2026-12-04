@@ -1,15 +1,16 @@
 class Solution {
     public boolean isPalindrome(int x) {
-        String num=String.valueOf(x);
-        int left=0;
-        int right=num.length()-1;
-        while(left<=right){
-            if(num.charAt(left)==num.charAt(right)){
-                left++;
-                right--;
-            }
-            else return false;
+        if (x < 0) {
+            return false;
         }
-        return true;
+        int org = x;
+        int rev = 0;
+        while (x != 0) {
+            int d = x % 10;
+            rev = rev * 10 + d;
+            x /= 10;
+        }
+        return org == rev;
+
     }
 }
