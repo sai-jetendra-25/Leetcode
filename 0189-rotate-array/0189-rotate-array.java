@@ -1,17 +1,17 @@
 class Solution {
     public void rotate(int[] nums, int k) {
-        int n=nums.length;
-       int[] ans=new int [n];
-       k=k%n;
-        for(int i=0;i<n;i++){
-            ans[(i+k)%n]=nums[i];
-
+        k %= nums.length;
+        rev(nums, 0, nums.length - 1);
+        rev(nums, 0, k - 1);
+        rev(nums, k, nums.length - 1);
+    }
+    private void rev(int[] nums, int left, int right) {
+        while (left < right) {
+            int temp = nums[left];
+            nums[left] = nums[right];
+            nums[right] = temp;
+            left++;
+            right--;
         }
-        for(int i=0;i<n;i++){
-            nums[i]=ans[i];
-        }
-      
-     
-      
     }
 }
