@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/sai-jetendra-25/Leetcode/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/sai-jetendra-25/Leetcode/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/sai-jetendra-25/Leetcode/tree/master/0066-plus-one) |
+| [0079-word-search](https://github.com/sai-jetendra-25/Leetcode/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/sai-jetendra-25/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/sai-jetendra-25/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/sai-jetendra-25/Leetcode/tree/master/0136-single-number) |
@@ -267,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/sai-jetendra-25/Leetcode/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/sai-jetendra-25/Leetcode/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/sai-jetendra-25/Leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0079-word-search](https://github.com/sai-jetendra-25/Leetcode/tree/master/0079-word-search) |
 | [0171-excel-sheet-column-number](https://github.com/sai-jetendra-25/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0344-reverse-string](https://github.com/sai-jetendra-25/Leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/sai-jetendra-25/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
@@ -330,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0079-word-search](https://github.com/sai-jetendra-25/Leetcode/tree/master/0079-word-search) |
 | [0240-search-a-2d-matrix-ii](https://github.com/sai-jetendra-25/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [1572-matrix-diagonal-sum](https://github.com/sai-jetendra-25/Leetcode/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/sai-jetendra-25/Leetcode/tree/master/1672-richest-customer-wealth) |
@@ -458,6 +461,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/sai-jetendra-25/Leetcode/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/sai-jetendra-25/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/sai-jetendra-25/Leetcode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/sai-jetendra-25/Leetcode/tree/master/0101-symmetric-tree) |
@@ -509,4 +513,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/sai-jetendra-25/Leetcode/tree/master/1051-height-checker) |
+## Backtracking
+|  |
+| ------- |
+| [0079-word-search](https://github.com/sai-jetendra-25/Leetcode/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
