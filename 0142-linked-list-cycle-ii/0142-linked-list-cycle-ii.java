@@ -22,9 +22,11 @@ public class Solution {
                     start = start.next;
                     slow = slow.next;
                 }
-                return start;
+                return slow;
+
             }
         }
         return null;
+
     }
 }
